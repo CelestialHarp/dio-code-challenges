@@ -1,0 +1,54 @@
+other challenges I couldn't translate the output messages like "Acesso Permitido" (Acess Granted) because the platform had an automatic code vallidation that only accepted the code that had the right outputs according to the instructions, that were in portuguese, but I think anyone propably can still understand it though, based on the translated instructions.
+
+[EN-US]:
+Challenge
+A library is implementing an automated system to grant access to the rare books area. The system must allow entry only to authorized visitors who are at least 18 years old. To achieve this, it is necessary to use logical operators, conditional structures (if, else, else if), and basic concepts such as primitive types and keywords. Develop a program that checks whether a visitor can access a special room.
+
+Input
+The program should receive the following values:
+
+A Boolean value (decrement if the visitor has a request) (true or false)
+An integer representing the visitor's age
+Output
+It should return a String with the messages:
+
+"Access granted" if the user has permission and is 18 years or older.
+"Access denied" if the user does not have permission.
+"Insufficient age" if the user has permission, but is a minor.
+Examples
+The table below presents examples with some input data and their respective expected outputs. Be sure to test your program with these examples and other possible cases.
+
+Input Output
+true
+20 Access allowed
+false
+25 Access denied
+true
+16 Insufficient age
+
+[PT-BR]:
+
+Desafio
+Uma biblioteca está implementando um sistema automatizado para liberar o acesso à área de livros raros. O sistema deve permitir a entrada apenas para visitantes autorizados e com idade mínima de 18 anos. Para isso, é necessário utilizar operadores lógicos, estruturas condicionais (if, else, else if) e conceitos básicos como tipos primitivos e palavras-chave. Desenvolva um programa que verifique se o visitante pode acessar a sala especial.
+
+Entrada
+O programa deve receber os seguintes valores:
+
+Um valor booleano indicando se o visitante possui autorização (true ou false)
+Um número inteiro representando a idade do visitante
+Saída
+Deverá retornar uma String com as mensagens:
+
+"Acesso permitido" se o usuário tiver permissão e for maior ou igual a 18 anos.
+"Acesso negado" se o usuário não tiver permissão.
+"Idade insuficiente" se o usuário tiver permissão, mas for menor de idade.
+Exemplos
+A tabela abaixo apresenta exemplos com alguns dados de entrada e suas respectivas saídas esperadas. Certifique-se de testar seu programa com esses exemplos e com outros casos possíveis.
+
+Entrada	     Saída
+true
+20	      Acesso permitido
+false
+25	      Acesso negado
+true
+16	Idade insuficiente

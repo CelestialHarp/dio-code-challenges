@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+/home/bard/Documents/Minhas coisas/Repos/DIO Code Challenges/.metadata/.plugins/org.eclipse.jdt.core
+2343426809.index
+900586112.index
+1865797976.index
